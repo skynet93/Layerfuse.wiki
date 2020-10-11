@@ -22,8 +22,12 @@ The areas of the polygons in GeoDataFrame B and their areas of overlap with the 
 | B2      | 15   | 0          | 6          | 4          | 4          | 1          |
 | B3      | 25   | 0          | 0          | 0          | 16         | 4          |
 
-The merged value of _x_ for polygon _B1_ will be </br></br>  
-![b1x].
+The merged value of _x_ for polygon _B1_ will be 
+</br></br> ![b1x].</br></br>
+The merged value of _y_ for polygon _B2_ will be 
+</br></br> ![b1y].</br></br>
 
-[b1x]: http://chart.apis.google.com/chart?cht=tx&chl=\frac{5}{14}\times{}70+\frac{9}{20}\times{}80+\frac{6}{15}\times{}30=73
+
+[b1x]: https://render.githubusercontent.com/render/math?math=\frac{5}{14}\times{}70%2B\frac{9}{20}\times{}80%2B\frac{6}{15}\times{}30=73
+[b1y]: https://render.githubusercontent.com/render/math?math=\frac{5}{20}\times{}5%2B\frac{9}{20}\times{}4%2B\frac{6}{20}\times{}2=
 
