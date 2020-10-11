@@ -72,7 +72,7 @@ polygonsB.append(Polygon(zip([ 8, 13, 13,  8,  8],
 
 geodatB = gpd.GeoDataFrame(geometry=polygonsB)
 
-# Plot if needed
+# Plot
 # ax = geodatA.plot(edgecolor="k")
 # ax = geodatB.plot(ax = ax, facecolor="white", legend=True, edgecolor="k", alpha=.5)
 # Note that third polygon in geodatB is not completely overlapped by geodatA.
@@ -87,4 +87,18 @@ fused_layer[["x","y"]] = fused_layer[["x","y"]].divide(fused_layer["_OVERLAP"], 
 
 print("After correction")
 print(fused_layer)
+```
+
+Produces the following outputs:
+```
+Before correction
+                                            geometry     x         y  _OVERLAP
+0  POLYGON ((1.00000 1.00000, 5.00000 1.00000, 5....  73.0  3.650000       1.0
+1  POLYGON ((5.00000 1.00000, 8.00000 1.00000, 8....  50.0  3.333333       1.0
+2  POLYGON ((8.00000 1.00000, 13.00000 1.00000, 1...  72.0  2.880000       0.8
+After correction
+                                            geometry     x         y  _OVERLAP
+0  POLYGON ((1.00000 1.00000, 5.00000 1.00000, 5....  73.0  3.650000       1.0
+1  POLYGON ((5.00000 1.00000, 8.00000 1.00000, 8....  50.0  3.333333       1.0
+2  POLYGON ((8.00000 1.00000, 13.00000 1.00000, 1...  90.0  3.600000       0.8
 ```
