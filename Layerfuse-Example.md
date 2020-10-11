@@ -1,4 +1,4 @@
-# Layerfuse Example
+# Example Case
 
 Consider the case of the two GeoDataFrame A and B shown below. A has 5 polygons and B has 3.
 
