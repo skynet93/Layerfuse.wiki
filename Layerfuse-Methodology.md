@@ -20,5 +20,5 @@ where _y<sub>p</sub>_ is a density attribute for polygon _p_.
 
 
 
-[eq1]: http://chart.apis.google.com/chart?cht=tx&chl=x_p=\sum_{q\in{}B}\frac{Area(Overlap(p,q))}{Area(q)}\times{}x_q
-[eq1]: http://chart.apis.google.com/chart?cht=tx&chl=y_p=\sum_{q\in{}B}\frac{Area(Overlap(p,q))}{Area(p)}\times{}y_q
+[eq1]: https://render.githubusercontent.com/render/math?math=x_p=\sum_{q\in{}B}\frac{Area(Overlap(p,q))}{Area(q)}\times{}x_q
+[eq1]: https://render.githubusercontent.com/render/math?math=y_p=\sum_{q\in{}B}\frac{Area(Overlap(p,q))}{Area(p)}\times{}y_q
