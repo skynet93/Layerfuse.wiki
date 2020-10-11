@@ -22,7 +22,7 @@ where _y<sub>p</sub>_ is a density attribute for polygon _p_.
 
 Consider the case of the two GeoDataFrame A and B shown below. A has 5 polygons and B has 3.
 
-![Image of GeoDataFrames A and B](Res\Polygons.png)
+![Image of GeoDataFrames A and B](https://raw.githubusercontent.com/skynet93/Layerfuse/main/Res/Polygons.png)
 
 GeoDataFrame A has a size attribute _x_ and a density attribute _y_. These attributes have to be merged into the GeoDataFrame B. The areas of the polygons in A, areas of polygons in B and the area of overlap between polygons of A and polygons of B are known. The attribute values of the two GeoDataFrames A are given below.
 
